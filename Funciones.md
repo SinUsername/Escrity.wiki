@@ -2,7 +2,7 @@
 
 ## Nuevo diseño
 
-A **Escrity** se le ha creado un nuevo diseño de interfaz el cual podran visualizar al descargar el .exe el cual igualmente ira cambiando con el pasar el tiempo para que sea más comodo de usar y facil crear.
+A **Escrity** se le ha creado un nuevo diseño de interfaz el cual podran visualizar al descargar el .exe el cual igualmente ira cambiando con el pasar el tiempo para que sea más ¡comodo de usar y facil crear!.
 
 ## ¿Assets o Textures?
 
